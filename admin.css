@@ -1,0 +1,57 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #1e1e2f; /* dark background for contrast */
+    margin: 0;
+    padding: 0;
+    color: #e0e0e0;
+}
+
+.admin-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    background: #2c2c3e; /* slightly lighter dark container */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.admin-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ff7f50; /* eye-catching header color */
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+.booking-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px; /* space between rows for modern look */
+}
+
+.booking-table th, .booking-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: none;
+    
+}
+
+.booking-table th {
+    background: linear-gradient(135deg, #ff7f50, #ffb347); /* warm gradient header */
+    color: #fff;
+    font-weight: 600;
+}
+
+.booking-table td {
+    background: #383856; /* slightly lighter row color */
+    color: #e0e0e0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.booking-table tr td:first-child {
+    font-weight: 600; /* highlight index column */
+}
+
+.booking-table tr:hover td {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255,127,80,0.3); /* subtle glow effect on hover */
+}
